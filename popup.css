@@ -92,6 +92,8 @@ body.bar-standalone.collapsed .bar-content{display:flex}
 .demo-review-panel .row{align-items:center}
 .idle-work-log{max-height:220px;overflow:auto;margin:8px 0 14px;padding:0 0 0 24px;color:var(--ink);font-size:12px;line-height:1.55}
 .idle-work-log li{padding:5px 0;border-bottom:1px solid #e3e9ef;overflow-wrap:anywhere}
+.idle-master-toggle{border-width:2px;background:rgba(49,211,179,.18);font-size:14px}
+.idle-master-toggle input{width:24px;height:24px}
 .idle-work-log .muted{color:var(--muted)}
 .idle-material-form{margin:14px 0;padding:14px;border:1px solid rgba(95,204,235,.38);border-radius:13px;background:rgba(24,91,122,.17)}.idle-material-form h3{margin:0 0 7px;color:#e8f8ff}.idle-material-form label{display:block;margin:10px 0 5px;color:#d7eef8;font-size:12px;font-weight:700}.idle-material-form select,.idle-material-form input[type=file],.idle-material-form textarea{width:100%;box-sizing:border-box}.idle-material-form textarea{resize:vertical}.idle-material-form .notice{margin-bottom:0}
 @media(max-width:620px){.demo-review-heading{gap:6px}.demo-review-thread{max-height:200px}.demo-review-panel{padding:10px}.demo-review-bubble{max-width:98%}#demo-result:fullscreen{padding:10px}#demo-result:fullscreen .demo-monitor{width:100%;height:auto;min-height:0;aspect-ratio:var(--demo-aspect,1.7778)}}
@@ -116,3 +118,11 @@ body.bar-standalone header .tabs{overflow:visible}
 .profile-transfer{border-color:rgba(111,208,232,.34);background:rgba(42,75,96,.22)}.profile-transfer h2{color:#e7f8ff}.profile-transfer .notice{overflow-wrap:anywhere}
 
 .tabs .tab{position:relative;border-radius:8px 8px 3px 3px;transition:color .18s,background .18s,border-color .18s}.tabs .tab::after{content:"";position:absolute;left:12%;right:12%;bottom:-6px;height:3px;border-radius:4px;background:transparent;transform:scaleX(.3);transition:background .18s,transform .18s,box-shadow .18s}.tabs .tab.active::after{background:linear-gradient(90deg,#53d8f2,#84f3c0);transform:scaleX(1);box-shadow:0 0 9px rgba(83,216,242,.6)}.record-countdown{font-variant-numeric:tabular-nums;font-weight:800;border-left:4px solid #42cadc;padding:10px 12px;background:linear-gradient(100deg,rgba(27,116,138,.22),rgba(71,85,154,.18));box-shadow:0 0 14px rgba(69,215,234,.14)}.demo-pointer{font-size:42px!important;text-shadow:0 0 2px #fff,0 2px 3px #111;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 8px #ff8a00)!important;animation:demo-pointer-boomerang 1.6s ease-in-out infinite!important}.demo-target-pulse{width:34px!important;height:34px!important;border-width:3px!important;box-shadow:0 0 12px #ff9c16}
+
+.demo-monitor{min-height:40vh;max-height:76vh}.demo-scene,.demo-scene img{max-height:72vh}.demo-scene img{object-fit:contain}#demo-monitor:fullscreen{width:100vw;height:100vh;min-height:0;max-height:none;margin:0;padding:16px;box-sizing:border-box;border:0;border-radius:0;background:#f4f4f4;display:grid;place-items:center;overflow:auto}#demo-monitor:fullscreen .demo-scene,#demo-monitor:fullscreen .demo-scene img{max-height:none}
+
+/* Keep the arrowhead itself centered on the verified target ring. */
+.demo-pointer{translate:none!important}
+@keyframes demo-pointer-boomerang{0%{transform:translate(calc(-100% + var(--pointer-dx)),calc(-50% + var(--pointer-dy)));opacity:.65}42%,68%{transform:translate(-100%,-50%);opacity:1}100%{transform:translate(calc(-100% + var(--pointer-dx)),calc(-50% + var(--pointer-dy)));opacity:.65}}
+@media(prefers-reduced-motion:reduce){.demo-pointer{transform:translate(-100%,-50%)!important}}
+
