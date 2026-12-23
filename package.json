@@ -28,10 +28,12 @@
       "popup.js",
       "index.html",
       "supabase/**/*",
+      "assets/**/*",
       "README.md",
       "LICENSE*"
     ],
     "win": {
+      "icon": "assets/reminder4-icon.ico",
       "target": [
         "nsis",
         "portable"
