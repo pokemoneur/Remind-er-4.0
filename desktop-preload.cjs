@@ -9,3 +9,4 @@ contextBridge.exposeInMainWorld("remiDesktop", {
   onScreenEnded: callback => ipcRenderer.on("remi:screen-ended", () => callback()),
   onTaskbarActivate: callback => ipcRenderer.on("remi:taskbar-activate", () => callback())
 });
+
