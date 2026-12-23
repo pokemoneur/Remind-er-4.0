@@ -277,3 +277,4 @@ app.on("before-quit", event => {
   quitDrainStarted = true;
   saveQueue.finally(() => app.quit());
 });
+
